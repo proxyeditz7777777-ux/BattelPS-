@@ -1,2 +1,0 @@
-# BattelPS-
-Online multiplayer game
